@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6e0118/v1
+canonical_location: https://kanripo.org/bkk/KR6e0118/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 華嚴經綸貫
+  identifiers:
+    alt_id:
+    - X03n0220
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X03/X03n0220.xml
+    old_id: X03n0220
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0118_000.yaml, hash: 'sha256:f3b6a98e1be2fb44504698efae7d12631d02fc4d60763a840bdf0fcb33bd4e23'}
+  - {seq: 1, filename: KR6e0118_001.yaml, hash: 'sha256:b8f8bb15c632f79fb5b5fc41303de74b5a87c13fbdbe3ea82df6cc9ce1dd9f38'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6e0118_001.markers.yaml, hash: 'sha256:7842d88bb1c8348e9ba7ce58c1c31c18f7e6adf1df5cf56720b99deda085b160'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0118_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4053
+  label: 復菴和尚華嚴綸貫
+  type: juan
+  level: 1
+hash: sha256:0ac7a6c82b5a0f726531efe62911407ab381edf33ebe5c74ea21381b5edefddd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6e0118/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴經綸貫
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X03/X03n0220.xml
+    old_id: X03n0220
+hash: sha256:f3b6a98e1be2fb44504698efae7d12631d02fc4d60763a840bdf0fcb33bd4e23
