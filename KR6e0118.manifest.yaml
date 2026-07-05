@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0118_000.yaml, hash: 'sha256:f3b6a98e1be2fb44504698efae7d12631d02fc4d60763a840bdf0fcb33bd4e23'}
-  - {seq: 1, filename: KR6e0118_001.yaml, hash: 'sha256:b8f8bb15c632f79fb5b5fc41303de74b5a87c13fbdbe3ea82df6cc9ce1dd9f38'}
+  - {seq: 1, filename: KR6e0118_001.yaml, hash: 'sha256:670ad57ee81aaadc736290b1af4cc6b1b028e8b9563d1dc299a0e4006e45ef0d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0118_001.markers.yaml, hash: 'sha256:7842d88bb1c8348e9ba7ce58c1c31c18f7e6adf1df5cf56720b99deda085b160'}
+  - {seq: 0, role: markers, filename: assets/KR6e0118_000.markers.yaml, hash: 'sha256:d12b7f99228092f6588ead0640ba7f7ce65e7a33c05ee69215efa26a524b9544'}
+  - {seq: 1, role: markers, filename: assets/KR6e0118_001.markers.yaml, hash: 'sha256:5b0987c95460d5145f70a01b488e92bd9511cf476dc5a991f09456043e06bd08'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 復菴和尚華嚴綸貫
   type: juan
   level: 1
-hash: sha256:0ac7a6c82b5a0f726531efe62911407ab381edf33ebe5c74ea21381b5edefddd
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b0de3771ae11903a2c4bf9d0f1cc87a2787a285e2ecbcaffae99cc7ccc3ac956
